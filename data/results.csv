@@ -1,0 +1,4 @@
+file_name,mode,scale_cm_per_px,body_length_cm,height_at_withers_cm,chest_width_cm,rump_angle_deg,score_body_length,score_height_withers,score_chest_width,score_rump_angle,composite_score
+download (1).jpeg,Manual Assist,0.0,508.2098083496094,148.0,1.0,-90.7031809839051,100.0,81.54,0.0,0.0,59.46
+download (1).jpeg,Automatic (AI),0.0,508.2098083496094,148.0,1.0,-90.7031809839051,100.0,81.54,0.0,0.0,59.46
+download.jpeg,Automatic (AI),0.0,293.79669189453125,148.0,175.0,-88.87844911853465,100.0,81.54,100.0,0.0,79.46
